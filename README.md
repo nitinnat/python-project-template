@@ -4,7 +4,6 @@
 
 **A production-ready, batteries-included RAG platform for document chat and knowledge retrieval**
 
-*We built One-Stop RAG faster by cloning our [Python Project Template](https://github.com/nitinnat/python-project-template) and tailoring it for RAG.*
 
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.109+-00a393.svg)](https://fastapi.tiangolo.com)
@@ -60,7 +59,7 @@
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/nitinnat/one-stop-rag.git one-stop-rag
+git clone https://github.com/nitinnat/python-project-template.git one-stop-rag
 cd one-stop-rag
 
 # 2. Run interactive setup
@@ -1352,8 +1351,8 @@ git push origin feature/amazing-feature
 
 - **Documentation:** See [TECHNICAL_DESIGN.md](TECHNICAL_DESIGN.md) for detailed architecture
 - **API Docs:** http://localhost:8000/docs (when running)
-- **Issues:** [Report bugs](https://github.com/nitinnat/one-stop-rag/issues)
-- **Discussions:** [Ask questions](https://github.com/nitinnat/one-stop-rag/discussions)
+- **Issues:** [Report bugs](https://github.com/nitinnat/python-project-template/issues)
+- **Discussions:** [Ask questions](https://github.com/nitinnat/python-project-template/discussions)
 
 ### Reporting Bugs
 
@@ -1384,8 +1383,8 @@ You are free to:
 
 ⭐ **Star this repo** if you find it helpful!
 
-[Report Bug](https://github.com/nitinnat/one-stop-rag/issues) •
-[Request Feature](https://github.com/nitinnat/one-stop-rag/issues) •
-[Discussions](https://github.com/nitinnat/one-stop-rag/discussions)
+[Report Bug](https://github.com/nitinnat/python-project-template/issues) •
+[Request Feature](https://github.com/nitinnat/python-project-template/issues) •
+[Discussions](https://github.com/nitinnat/python-project-template/discussions)
 
 </div>
