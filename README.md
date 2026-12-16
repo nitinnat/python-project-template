@@ -4,7 +4,6 @@
 
 **A production-ready, batteries-included RAG platform for document chat and knowledge retrieval**
 
-*We built One-Stop RAG faster by cloning our [Python Project Template](https://github.com/nitinnat/python-project-template) and tailoring it for RAG.*
 
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.109+-00a393.svg)](https://fastapi.tiangolo.com)

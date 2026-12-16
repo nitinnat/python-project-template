@@ -47,7 +47,7 @@ This project was bootstrapped from a reusable Python project template that provi
 
 ```bash
 # 1. Clone the template repository
-git clone https://github.com/nitinnat/python-project-template.git one-stop-rag
+git clone https://github.com/nitinnat/one-stop-rag.git one-stop-rag
 cd one-stop-rag
 
 # 2. Remove template git history and reinitialize
